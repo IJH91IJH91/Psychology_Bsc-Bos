@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Persuasion</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6; /* Light gray background */
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center p-4">
+    <div class="bg-white rounded-lg shadow-xl p-8 max-w-4xl w-full">
+        <!-- Header Section -->
+        <header class="mb-8 text-center">
+            <h1 class="text-4xl font-extrabold text-gray-900 mb-4 rounded-md p-2">Persuasion</h1>
+            <p class="text-lg text-gray-600">
+                Understanding the art and science of changing attitudes and beliefs.
+            </p>
+        </header>
+
+        <!-- Breadcrumbs -->
+        <nav class="text-sm text-gray-500 mb-6 px-4 py-2 bg-gray-100 rounded-md shadow-sm">
+            <ol class="list-none p-0 inline-flex">
+                <li class="flex items-center">
+                    <a href="module1_overview.html" class="text-blue-600 hover:text-blue-800">Module 1</a>
+                    <span class="mx-2 text-gray-400">/</span>
+                </li>
+                <li class="flex items-center">
+                    <a href="social_psychology_overview.html" class="text-blue-600 hover:text-blue-800">Social Psychology</a>
+                    <span class="mx-2 text-gray-400">/</span>
+                </li>
+                <li class="flex items-center text-gray-700 font-semibold">
+                    Persuasion
+                </li>
+            </ol>
+        </nav>
+
+        <!-- Introduction Section -->
+        <section class="prose max-w-none text-gray-700 leading-relaxed text-lg mb-8">
+            <p>
+                Persuasion is a powerful aspect of social interaction, referring to the process by which a person's attitudes or behaviors are influenced by communications from other people. It's a fundamental concept in social psychology, explaining how we are influenced by advertisements, political campaigns, and even everyday conversations.
+            </p>
+            <p>
+                Psychologists have developed various models to understand how persuasion works. In this section, we will explore two prominent dual-process models of persuasion: the Elaboration Likelihood Model (ELM) and the Heuristic-Systematic Model (HSM). These models propose that persuasion can occur via different routes, depending on the level of cognitive effort an individual is willing or able to exert.
+            </p>
+        </section>
+
+        <!-- Models Section -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+            <div class="bg-yellow-50 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                <h2 class="text-2xl font-bold text-yellow-800 mb-3">Elaboration Likelihood Model (ELM)</h2>
+                <p class="text-gray-700 mb-4">
+                    Explore Petty and Cacioppo's model, which describes two routes to persuasion: central and peripheral.
+                </p>
+                <a href="elm.html" class="inline-block bg-yellow-600 hover:bg-yellow-700 text-white font-semibold py-2 px-4 rounded-md transition-colors duration-300 shadow-md">
+                    Learn About ELM &rarr;
+                </a>
+            </div>
+
+            <div class="bg-red-50 p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300">
+                <h2 class="text-2xl font-bold text-red-800 mb-3">Heuristic-Systematic Model (HSM)</h2>
+                <p class="text-gray-700 mb-4">
+                    Discover Chaiken's model, which proposes systematic and heuristic processing routes.
+                </p>
+                <a href="hsm.html" class="inline-block bg-red-600 hover:bg-red-700 text-white font-semibold py-2 px-4 rounded-md transition-colors duration-300 shadow-md">
+                    Learn About HSM &rarr;
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer/Navigation -->
+        <footer class="text-center mt-8 pt-4 border-t border-gray-200">
+            <a href="social_psychology_overview.html" class="text-blue-600 hover:text-blue-800 font-medium">
+                &larr; Back to Social Psychology Overview
+            </a>
+        </footer>
+    </div>
+</body>
+</html>
